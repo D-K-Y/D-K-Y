@@ -122,21 +122,6 @@ main > section.visible {
     text-align: center; /* This centers the text content of h1, h2, p */
 }
 
-.profile-photo {
-    width: 140px; /* Or your desired width */
-    height: 140px; /* Or your desired height */
-    object-fit: cover;
-    border-radius: 50%;
-    margin-bottom: 1.2rem; /* Space below the photo */
-    border: 3px solid var(--primary);
-    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-
-    /* Key styles for centering the image itself: */
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-}
-
 .hero h1 {
     font-size: 2.1rem;
     margin-bottom: 0.5rem;
