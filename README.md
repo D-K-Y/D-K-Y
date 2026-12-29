@@ -1,19 +1,20 @@
 # Deepak Kumar Yadav
 
-<p align="center">
-  <img src="photo.jpg" alt="Deepak Kumar Yadav" width="180" style="border-radius:50%;margin-bottom:16px;">
-</p>
-
-
 🚀 **[View My Website](https://d-k-y.github.io/D-K-Y/)**
 
 **Engineering Leader | Backend Systems Specialist | Tech Optimist**
 
 ---
 
-## 👋 Welcome
+## About Me
 
-Hello! I’m Deepak Kumar Yadav, an engineering leader passionate about building high-performance software systems and leading teams to deliver scalable backend solutions that power real-world businesses.
+I’m an engineering leader who enjoys building high-performance software and helping teams deliver reliable, scalable systems. My work spans backend development, system architecture, cloud-native platforms, and engineering leadership, with hands-on experience in C++, Python, Go, and Linux.
+
+I’ve contributed to large-scale products across telecom, financial data, and retail analytics. I care about thoughtful architecture, pragmatic problem-solving, mentoring engineers, and creating systems that perform well in the real world.
+
+## Featured Project
+
+- **[Parquet Profiler](https://github.com/D-K-Y/ParquetProfiler-Distribution)** — a Windows desktop app for browsing, profiling, and comparing local Parquet files. [Download the installers](https://github.com/D-K-Y/ParquetProfiler-Distribution/releases/latest) and read the [user guide](https://github.com/D-K-Y/ParquetProfiler-Distribution/blob/main/docs/USER_GUIDE.md).
 
 ---
 
